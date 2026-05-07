@@ -40,3 +40,4 @@
   - next dev lock conflict
   - env validation errors
   - no-admin/no-docker scenario
+- Updated bun troubleshooting section to generic commands (removed machine-specific absolute path).

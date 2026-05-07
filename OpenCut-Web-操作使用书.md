@@ -47,9 +47,8 @@ bun dev:web
 若终端提示 `bun` 未识别，在当前 PowerShell 先执行：
 
 ```powershell
-$BUN_EXE = "C:\Users\YapingQu\AppData\Local\Microsoft\WinGet\Packages\Oven-sh.Bun_Microsoft.Winget.Source_8wekyb3d8bbwe\bun-windows-x64\bun.exe"
-$env:Path = "$env:Path;$(Split-Path $BUN_EXE)"
-Set-Alias bun $BUN_EXE
+winget install --id Oven-sh.Bun -e
+$env:Path = "$env:Path;" + [Environment]::GetEnvironmentVariable("Path", "User")
 bun -v
 ```
 
